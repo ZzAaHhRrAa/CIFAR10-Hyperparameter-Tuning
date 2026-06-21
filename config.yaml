@@ -1,0 +1,7 @@
+data:
+  batch_size: 64
+  num_workers: 0  # روی ویندوز فعلاً صفر بگذار تا خطای مولتی‌پردازش ندهد
+
+training:
+  epochs: 5
+  learning_rate: 0.001
