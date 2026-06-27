@@ -5,6 +5,7 @@ ENV/
 
 # Python cache
 **/__pycache__/
+.pytest_cache/
 *.pyc
 *.pyo
 *.pyd
@@ -20,3 +21,7 @@ mlflow_util_plots/
 # IDEs
 .vscode/
 .idea/
+
+
+data/
+mlruns/
