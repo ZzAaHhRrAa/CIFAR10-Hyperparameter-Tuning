@@ -1,8 +1,6 @@
 # CIFAR-10 Image Classification with MLOps Pipeline
 
-```
 A professional, production-ready computer vision pipeline designed to classify the CIFAR-10 dataset using a dynamic Convolutional Neural Network (CNN) in PyTorch. The project integrates corporate-level MLOps practices, employing **Optuna** for automated hyperparameter optimization and **MLflow** for experiment tracking and metric logging.
-```
 
 ---
 
